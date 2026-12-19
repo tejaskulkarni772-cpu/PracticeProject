@@ -350,7 +350,7 @@ namespace PracticeProject
             //p.checkPrime();
             //p.checkFibonacciwithoutthird();
             //p.withthirdFibonacci();
-            p.printPattern()
+            p.printPattern();
         }
     }
 }
